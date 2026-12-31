@@ -1,0 +1,15 @@
+control TRIAL PASS 53
+dusk FAIL report locked
+grove FAIL grove once
+copper FAIL seam yield
+pay FAIL no partial spend
+still FAIL one still
+relay FAIL terminal cannot relay
+gust FAIL gust forecast
+repair FAIL repair flow
+transfer FAIL charge priority
+cap FAIL store cap then consume
+escape FAIL live lift required
+hunger FAIL shortage
+heal FAIL medicine
+NEGATIVE PASS 13

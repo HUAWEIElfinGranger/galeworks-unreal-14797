@@ -1,0 +1,1 @@
+Visuals are drawn in C++ at runtime. No imported media.

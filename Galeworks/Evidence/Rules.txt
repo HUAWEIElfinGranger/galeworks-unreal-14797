@@ -1,0 +1,54 @@
+OK title locked
+OK first dusk
+OK report locked
+OK next day
+OK boundaries
+OK grove once
+OK seam yield
+OK build cleared
+OK occupied
+OK help freeze
+OK help close
+OK hub guarded
+OK stranded mill
+OK connect mill
+OK no partial spend
+OK one still
+OK one farm
+OK dock only
+OK brace once
+OK priority loop
+OK loop dedup
+OK cut removes relay
+OK alternate path
+OK terminal cannot relay
+OK no diagonals
+OK no row wrap
+OK preview is pure
+OK last job counts
+OK gust forecast
+OK strike before flow
+OK repair flow
+OK water first
+OK food first
+OK braced in storm
+OK double wind
+OK charge from surplus
+OK charge priority
+OK bank charge
+OK charge ceiling
+OK store cap then consume
+OK live lift required
+OK shortage
+OK empty medicine
+OK medicine
+OK heal cap
+OK death stops
+OK loss locked
+OK retry
+OK three mill win
+OK two mill win
+OK one key control
+OK missed brace
+OK reset
+TRIAL PASS 53

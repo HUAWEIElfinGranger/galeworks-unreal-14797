@@ -1,0 +1,12 @@
+VALE_START drill=1 replay=1
+VALE_SHOT i=1 page=0 day=1 moves=5 tile=12 wood=3 ore=3 water=3 food=3 hp=8 mode=0 charge=0 night=0 note=0 help=0 mills=0 still=0 field=0 lift=0 flow=0 live=4096 seal=0 cut=0 stamp=216134235 points=184
+VALE_SHOT i=2 page=1 day=1 moves=5 tile=12 wood=3 ore=3 water=3 food=3 hp=8 mode=0 charge=0 night=0 note=0 help=0 mills=0 still=0 field=0 lift=0 flow=0 live=4096 seal=0 cut=0 stamp=216134235 points=184
+VALE_SHOT i=3 page=1 day=1 moves=5 tile=7 wood=3 ore=2 water=3 food=3 hp=8 mode=0 charge=0 night=0 note=3 help=0 mills=0 still=0 field=0 lift=0 flow=0 live=4096 seal=0 cut=0 stamp=186695762 points=183
+VALE_SHOT i=4 page=1 day=1 moves=5 tile=2 wood=3 ore=2 water=3 food=3 hp=8 mode=0 charge=0 night=0 note=15 help=0 mills=0 still=0 field=0 lift=0 flow=0 live=4096 seal=0 cut=0 stamp=186695762 points=183
+VALE_SHOT i=5 page=1 day=1 moves=5 tile=0 wood=7 ore=2 water=3 food=3 hp=8 mode=0 charge=0 night=0 note=2 help=0 mills=0 still=0 field=0 lift=0 flow=0 live=4096 seal=0 cut=0 stamp=438456430 points=187
+VALE_SHOT i=6 page=1 day=1 moves=5 tile=0 wood=7 ore=2 water=3 food=3 hp=8 mode=0 charge=0 night=0 note=6 help=0 mills=0 still=0 field=0 lift=0 flow=0 live=4096 seal=0 cut=0 stamp=438456430 points=187
+VALE_SHOT i=7 page=1 day=1 moves=5 tile=1 wood=7 ore=6 water=3 food=3 hp=8 mode=0 charge=0 night=0 note=2 help=0 mills=0 still=0 field=0 lift=0 flow=0 live=4096 seal=0 cut=0 stamp=400265763 points=191
+VALE_SHOT i=8 page=1 day=1 moves=5 tile=6 wood=7 ore=5 water=3 food=3 hp=8 mode=0 charge=0 night=0 note=3 help=0 mills=0 still=0 field=0 lift=0 flow=0 live=4096 seal=0 cut=0 stamp=17565614 points=190
+VALE_SHOT i=9 page=1 day=1 moves=5 tile=6 wood=7 ore=5 water=3 food=3 hp=8 mode=0 charge=0 night=0 note=3 help=1 mills=0 still=0 field=0 lift=0 flow=0 live=4096 seal=0 cut=0 stamp=17565614 points=190
+VALE_SHOT i=10 page=0 day=1 moves=5 tile=12 wood=3 ore=3 water=3 food=3 hp=8 mode=0 charge=0 night=0 note=0 help=0 mills=0 still=0 field=0 lift=0 flow=0 live=4096 seal=0 cut=0 stamp=216134235 points=184
+VALE_END pictures=10
